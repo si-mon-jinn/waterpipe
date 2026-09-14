@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "llm-waterpipe"
-version = "1.0.0"
+version = "1.0.1"
 description = "Evaluation pipeline for LLM watermark detection experiments"
 readme = "README.md"
 license = "EUPL-1.2"
